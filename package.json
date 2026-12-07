@@ -42,10 +42,10 @@
   "author": "GENTILHOMME Thomas <gentilhomme.thomas@gmail.com>",
   "license": "MIT",
   "devDependencies": {
-    "@openally/config.eslint": "3.0.3",
-    "@openally/config.typescript": "^1.0.3",
+    "@openally/config.eslint": "3.1.0",
+    "@openally/config.typescript": "^2.0.0",
     "@types/ms": "2.1.0",
-    "@types/node": "26.6.9",
+    "@types/node": "26.6.11",
     "c8": "^12.0.0",
     "typescript": "7.0.2"
   },
